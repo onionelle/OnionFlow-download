@@ -2,7 +2,7 @@
 
 Onion Flow（简称 Onion）贴在屏幕顶部中央。收起时是一条小胶囊，能看到角色、系统状态或时间。点开以后是音乐面板：可以播本地歌曲和线上发现，看歌词，下面放常用软件和临时文件，底栏显示 GPU、风扇、CPU、内存和网速。同一局域网里可以用浏览器遥控播放。
 
-Windows 和 macOS 都提供打好的安装包。这个仓库没有源码。
+Windows 和 macOS 都提供打好的压缩包。这个仓库没有源码。
 
 ## 界面
 
@@ -32,6 +32,8 @@ Windows 和 macOS 都提供打好的安装包。这个仓库没有源码。
 
 ## 下载
 
+macOS 当前是 1.8。Windows 仍是 1.7。
+
 ### Windows
 
 [OnionFlow-1.7-win-x64.zip](https://github.com/onionelle/OnionFlow-download/releases/download/v1.7/OnionFlow-1.7-win-x64.zip)
@@ -40,7 +42,7 @@ Windows 和 macOS 都提供打好的安装包。这个仓库没有源码。
 
 ### macOS
 
-[OnionFlow-1.7-macos-universal.zip](https://github.com/onionelle/OnionFlow-download/releases/download/v1.7/OnionFlow-1.7-macos-universal.zip)
+[OnionFlow-1.8-macos-universal.zip](https://github.com/onionelle/OnionFlow-download/releases/download/v1.8/OnionFlow-1.8-macos-universal.zip)
 
 macOS 15 及以上，Apple Silicon 和 Intel 都能用。这个包没有开发者签名。解压后执行：
 
