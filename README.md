@@ -32,7 +32,7 @@ Windows 和 macOS 都提供打好的压缩包。这个仓库没有源码。
 
 ## 下载
 
-macOS 当前是 1.9。Windows 仍是 1.7。
+macOS 当前是 1.10。Windows 仍是 1.7。
 
 ### Windows
 
@@ -42,7 +42,7 @@ macOS 当前是 1.9。Windows 仍是 1.7。
 
 ### macOS
 
-[OnionFlow-1.9-macos-universal.zip](https://github.com/onionelle/OnionFlow-download/releases/download/v1.9/OnionFlow-1.9-macos-universal.zip)
+[OnionFlow-1.10-macos-universal.zip](https://github.com/onionelle/OnionFlow-download/releases/download/v1.10/OnionFlow-1.10-macos-universal.zip)
 
 macOS 15 及以上，Apple Silicon 和 Intel 都能用。这个包没有开发者签名。解压后执行：
 
